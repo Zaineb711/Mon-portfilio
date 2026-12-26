@@ -14,7 +14,6 @@ header {
     background-color: #fffaf9;
 }
 
-/* ----- Barre de navigation ----- */
 
 
 .navbar {
@@ -156,7 +155,6 @@ header {
     font-weight: 700;
 }
 
-/* Responsive layout */
 @media (max-width: 900px) {
     .navbar {
         padding: 18px 5%;
