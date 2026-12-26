@@ -1,0 +1,193 @@
+body {
+    margin: 0;
+    background-color: #fffaf9;
+    font-family: Arial, sans-serif;
+    color: #333;
+    padding-top: 80px;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #fffaf9;
+}
+
+/* ----- Barre de navigation ----- */
+
+
+.navbar {
+    background-color: white;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    color: #c77d91;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links .active,
+.nav-links a:hover {
+    color: #c77d91;
+}
+.testimonials-section {
+    width: min(1100px, 88%);
+    margin: 0 auto;
+    padding: 65px 0 80px;
+}
+
+.intro {
+    max-width: 720px;
+    margin: 0 auto 32px;
+    text-align: center;
+}
+
+.eyebrow {
+    margin-bottom: 12px;
+    color:  #c77d91;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.intro h1 {
+    margin-bottom: 15px;
+    font-size: clamp(30px, 5vw, 46px);
+    line-height: 1.15;
+}
+
+.description {
+    color: #6d7285;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Centered IIT image */
+.iit-image {
+    width: min(700px, 100%);
+    height: 300px;
+    margin: 0 auto 42px;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #e5e7f0;
+    box-shadow: 0 12px 30px rgba(35, 40, 80, 0.12);
+}
+
+.iit-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+/* Testimonial blocks */
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.testimonial-card {
+    min-height: 270px;
+    padding: 26px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #ffffff;
+    border: 1px solid #ececf4;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(35, 40, 80, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(35, 40, 80, 0.11);
+}
+
+.quote-mark {
+    height: 35px;
+    color: #6558d3;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1;
+}
+
+.testimonial-card h2 {
+    margin: 12px 0;
+    font-size: 19px;
+}
+
+.testimonial-card p {
+    margin-bottom: 20px;
+    color: #6d7285;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.student-role {
+    margin-top: auto;
+    color: #6558d3;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 18px 5%;
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px 20px;
+    }
+
+    .testimonial-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .testimonials-section {
+        padding-top: 45px;
+    }
+
+    .iit-image {
+        height: 210px;
+    }
+
+    .testimonial-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .testimonial-card {
+        min-height: auto;
+    }
+}

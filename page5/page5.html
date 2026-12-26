@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Programming Quiz</title>
+    <link rel="stylesheet" href="page5.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">ZAINEB BEN AMEUR</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../page3/page3.html">Skills</a></li>
+                <li><a href="../page2/page2.html" >Diplomas</a></li>
+                <li><a href="../page4/page4.html">Intership</a></li>
+                <li><a href="page5.html" class="active">Quiz</a></li>
+                <li><a href="../page6/page6.html" >Contact</a></li>
+                <li><a href="../page7/page7.html">Testimonials</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page">
+        <section class="intro">
+            <p class="eyebrow">TEST YOUR KNOWLEDGE</p>
+            <h1>Programming Quiz</h1>
+            <p>Answer the questions and see how well you know web development!</p>
+        </section>
+
+        <form id="quiz-form">
+            <section class="question">
+                <h2>1. What does HTML stand for?</h2>
+                <label><input type="radio" name="q1" value="A" required> A. Hyper Text Making Language</label>
+                <label><input type="radio" name="q1" value="B"> B. Hyper Text Markup Language</label>
+                <label><input type="radio" name="q1" value="C"> C. High Text Machine Language</label>
+                <label><input type="radio" name="q1" value="D"> D. Home Tool Markup Language</label>
+            </section>
+
+            <section class="question">
+                <h2>2. Which language is used to style web pages?</h2>
+                <label><input type="radio" name="q2" value="A"> A. HTML</label>
+                <label><input type="radio" name="q2" value="B"> B. Python</label>
+                <label><input type="radio" name="q2" value="C"> C. CSS</label>
+                <label><input type="radio" name="q2" value="D"> D. Java</label>
+            </section>
+
+            <section class="question">
+                <h2>3. Which tag is used to create a link in HTML?</h2>
+                <label><input type="radio" name="q3" value="A"> A. &lt;p&gt;</label>
+                <label><input type="radio" name="q3" value="B"> B. &lt;img&gt;</label>
+                <label><input type="radio" name="q3" value="C"> C. &lt;h1&gt;</label>
+                <label><input type="radio" name="q3" value="D"> D. &lt;a&gt;</label>
+            </section>
+
+            <section class="question">
+                <h2>4. Which CSS property changes the text color?</h2>
+                <label><input type="radio" name="q4" value="A"> A. color</label>
+                <label><input type="radio" name="q4" value="B"> B. background</label>
+                <label><input type="radio" name="q4" value="C"> C. font-size</label>
+                <label><input type="radio" name="q4" value="D"> D. margin</label>
+            </section>
+
+            <section class="question">
+                <h2>5. Which symbol is used to select an ID in CSS?</h2>
+                <label><input type="radio" name="q5" value="A"> A. .</label>
+                <label><input type="radio" name="q5" value="B"> B. *</label>
+                <label><input type="radio" name="q5" value="C"> C. #</label>
+                <label><input type="radio" name="q5" value="D"> D. @</label>
+            </section>
+
+            <section class="question">
+                <h2>6. Which language makes web pages interactive?</h2>
+                <label><input type="radio" name="q6" value="A"> A. HTML</label>
+                <label><input type="radio" name="q6" value="B"> B. JavaScript</label>
+                <label><input type="radio" name="q6" value="C"> C. CSS</label>
+                <label><input type="radio" name="q6" value="D"> D. SQL</label>
+            </section>
+
+            <section class="question">
+                <h2>7. Which keyword declares a variable in JavaScript?</h2>
+                <label><input type="radio" name="q7" value="A"> A. print</label>
+                <label><input type="radio" name="q7" value="B"> B. define</label>
+                <label><input type="radio" name="q7" value="C"> C. variable</label>
+                <label><input type="radio" name="q7" value="D"> D. let</label>
+            </section>
+
+            <section class="question">
+                <h2>8. Which HTML tag is used to display an image?</h2>
+                <label><input type="radio" name="q8" value="A"> A. &lt;img&gt;</label>
+                <label><input type="radio" name="q8" value="B"> B. &lt;image&gt;</label>
+                <label><input type="radio" name="q8" value="C"> C. &lt;picture-text&gt;</label>
+                <label><input type="radio" name="q8" value="D"> D. &lt;src&gt;</label>
+            </section>
+
+            <section class="question">
+                <h2>9. Which CSS property changes the size of text?</h2>
+                <label><input type="radio" name="q9" value="A"> A. text-align</label>
+                <label><input type="radio" name="q9" value="B"> B. font-size</label>
+                <label><input type="radio" name="q9" value="C"> C. color</label>
+                <label><input type="radio" name="q9" value="D"> D. padding</label>
+            </section>
+
+            <section class="question">
+                <h2>10. Which method displays a message in the browser console?</h2>
+                <label><input type="radio" name="q10" value="A"> A. alert()</label>
+                <label><input type="radio" name="q10" value="B"> B. print()</label>
+                <label><input type="radio" name="q10" value="C"> C. console.log()</label>
+                <label><input type="radio" name="q10" value="D"> D. message()</label>
+            </section>
+
+            <button type="submit">Check my score</button>
+        </form>
+
+        <section id="result" class="result" aria-live="polite"></section>
+    </main>
+
+    <script src="page5.js"></script>
+</body>
+</html>

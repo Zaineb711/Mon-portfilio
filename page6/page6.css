@@ -1,0 +1,145 @@
+body {
+    margin: 0;
+    background-color: #fffaf9;
+    font-family: Arial, sans-serif;
+    color: #333;
+    padding-top: 80px;
+}
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    width: 100%;
+    background-color: #fffaf9;
+}
+
+/* ----- Barre de navigation ----- */
+
+
+.navbar {
+    background-color: white;
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.logo {
+    color: #c77d91;
+    font-size: 28px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.nav-links .active,
+.nav-links a:hover {
+    color: #c77d91;
+}
+.contact-section {
+    min-height: calc(100vh - 75px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.contact-content {
+    width: min(600px, 100%);
+    padding: 10px 0 10px 35px;
+    border-left: 3px solid #d8c8c0;
+}
+
+.eyebrow {
+    color: #b76e79;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+h1 {
+    margin: 12px 0;
+    font-size: 38px;
+}
+
+.description {
+    margin-bottom: 30px;
+    color: #666;
+    line-height: 1.7;
+}
+
+form label {
+    display: block;
+    margin: 16px 0 8px;
+    color: #555;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #ded8d5;
+    border-radius: 12px;
+    background: white;
+    font: inherit;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #e83e73, #f07835);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        padding: 18px 6%;
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .contact-content {
+        padding-left: 20px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+}

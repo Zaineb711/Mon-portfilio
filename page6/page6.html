@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="page6.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="../index.html" class="logo">ZAINEB BEN AMEUR</a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../page3/page3.html">Skills</a></li>
+                <li><a href="../page2/page2.html">Diplomas</a></li>
+                <li><a href="../page4/page4.html">Intership</a></li>
+                <li><a href="../page5/page5.html">Quiz</a></li>
+                <li><a href="page6.html" class="active">Contact</a></li>
+                <li><a href="../page7/page7.html">Testimonials</a></li>
+
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contact-section">
+        <div class="contact-content">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h1>Let’s talk about your project.</h1>
+            <p class="description">
+                Have a question or want to work together? Send me a message!
+            </p>
+
+            <form action="https://formsubmit.co/benameurzaineb02@gmail.com" method="POST">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Your email</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Your message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+                <input type="hidden" name="_subject" value="Nouveau message depuis le site">
+                <input type="text" name="_honey" style="display:none">
+
+                <button type="submit">Send message</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
